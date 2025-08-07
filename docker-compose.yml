@@ -1,0 +1,9 @@
+services:
+  pdf-viewer:
+    build: .
+    ports:
+      - "3000:3000"
+    container_name: pdf-viewer-app
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
